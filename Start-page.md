@@ -28,19 +28,19 @@ Flet-Chat is a modern, real-time chat application that demonstrates the power of
 
 ## Installation
 
-For detailed installation instructions, please visit our [Installation Guide](Installation-Guide).
+For detailed installation instructions, please visi [Installation Guide](Installation-Guide).
 
 ## Usage
 
-Learn how to use Flet-Chat with our step-by-step [User Guide](User-Guide).
+Learn how to use Flet-Chat with step-by-step [User Guide](User-Guide).
 
 ## Architecture
 
-Understand the structure of Flet-Chat by exploring our [Architecture Overview](Architecture-Overview).
+Understand the structure of Flet-Chat by exploring [Architecture Overview](Architecture-Overview).
 
 ## API Documentation
 
-For detailed API documentation, please refer to our [API Guide](API-Guide).
+For detailed API documentation, please refer to [API Guide](API-Guide).
 
 ---
 
