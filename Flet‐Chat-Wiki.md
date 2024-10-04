@@ -2,7 +2,7 @@
 
 Flet-Chat is a modern, real-time chat application built with Flet and FastAPI. This wiki serves as the central hub for all documentation related to the project.
 
-## 📚 Table of Contents
+## Table of Contents
 
 1. [Introduction](#introduction)
 2. [User Guide](#user-guide)
@@ -16,7 +16,7 @@ Flet-Chat demonstrates the power of Flet for building interactive UIs and FastAP
 
 ## User Guide
 
-Learn how to use Flet-Chat effectively with our comprehensive [user guide](User-Guide).
+Learn how to use Flet-Chat effectively with comprehensive [user guide](User-Guide).
 
 ## Developer Guide
 
@@ -24,7 +24,6 @@ For those looking to contribute to Flet-Chat or understand its inner workings.
 
 - [Setting Up Development Environment](Setting-Up-Development-Environment)
 - [Code Structure](Code-Structure)
-- [Coding Standards](Coding-Standards)
 - [Testing](Testing)
 
 ## API Documentation
