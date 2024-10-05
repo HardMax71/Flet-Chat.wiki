@@ -1,5 +1,3 @@
-# Setting Up Development Environment
-
 This guide will walk you through setting up the development environment for the Flet-Chat project. We'll be using Docker to containerize our services, making it easy to manage and deploy.
 
 ## Prerequisites
