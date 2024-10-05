@@ -6,7 +6,7 @@ Welcome to the Chat App! This guide will walk you through the various features a
 
 When you first open the app, you'll be greeted by the login screen.
 
-![GIF: Login screen demonstration]
+https://github.com/user-attachments/assets/6c89e745-f6dc-49fb-a15b-99927af3f955
 
 - Enter your username and password in the respective fields.
 - Click the "Login" button to access your account.
@@ -16,7 +16,7 @@ When you first open the app, you'll be greeted by the login screen.
 
 If you're a new user, you can create an account on the registration screen.
 
-![GIF: Registration process demonstration]
+https://github.com/user-attachments/assets/f202aaf7-e6ab-45ed-803a-ebee8358e4cf
 
 - Enter your desired username, email address, and password.
 - Click the "Register" button to create your account.
@@ -26,7 +26,7 @@ If you're a new user, you can create an account on the registration screen.
 
 After logging in, you'll see the Chat List screen, which displays all your active chats.
 
-![GIF: Chat List screen overview]
+https://github.com/user-attachments/assets/3d7e56d5-9276-438f-9f3e-6940611bf046
 
 - Each chat is represented by a tile showing the chat name and participants.
 - Unread messages are indicated by a red badge with the number of unread messages.
@@ -36,7 +36,7 @@ After logging in, you'll see the Chat List screen, which displays all your activ
 
 To start a new chat:
 
-![GIF: Starting a new chat]
+https://github.com/user-attachments/assets/a9b2a17e-8589-4b3f-9b95-588ac378e8ba
 
 - Use the search bar at the top to find users.
 - Type a username and click the search icon or press Enter.
@@ -47,7 +47,7 @@ To start a new chat:
 
 Each chat tile has additional options:
 
-![GIF: Demonstrating chat options]
+https://github.com/user-attachments/assets/e744ab2c-7fe4-47ab-8466-94da061c4216
 
 - Click the edit icon to rename the chat.
 - Click the delete icon to remove the chat from your list.
@@ -56,7 +56,7 @@ Each chat tile has additional options:
 
 The Chat Screen is where you can view and send messages within a specific chat.
 
-![GIF: Chat screen overview and sending a message]
+https://github.com/user-attachments/assets/33fe0f1e-d41a-475b-948c-22e3c3f69756
 
 - Messages are displayed in a scrollable list, with your messages on the right and others' on the left.
 - To send a message, type in the text field at the bottom and click the send button.
@@ -66,7 +66,7 @@ The Chat Screen is where you can view and send messages within a specific chat.
 
 Long-press on a message to see additional options:
 
-![GIF: Demonstrating message options]
+https://github.com/user-attachments/assets/8b8fb900-492c-4bff-88c4-9b0c7741f5c6
 
 - View who has read the message.
 - If it's your message, you can edit or delete it.
@@ -75,7 +75,7 @@ Long-press on a message to see additional options:
 
 You can manage chat participants:
 
-![GIF: Adding and removing chat members]
+https://github.com/user-attachments/assets/b3391ffd-b03f-4234-b28e-d15c4c05e8bf
 
 - Click the three-dot menu in the top right corner.
 - Select "Add Member" to invite a new user to the chat.
@@ -85,7 +85,7 @@ You can manage chat participants:
 
 Access your profile by clicking the person icon in the top left corner of the Chat List screen.
 
-![GIF: Navigating to and using the User Profile screen]
+https://github.com/user-attachments/assets/df13624b-8766-43d6-a2ac-55f09f9d19bb
 
 - View and edit your username and email.
 - Change your password by entering a new one.
@@ -100,14 +100,12 @@ Access your profile by clicking the person icon in the top left corner of the Ch
 
 ## 7. Error Handling
 
-If you encounter any issues:
+If you encounter any issues, for example - `Login Error`: 
 
-![GIF: Showing an error dialog]
+https://github.com/user-attachments/assets/770a0d2d-fb7d-4069-9713-434d24e9d2f4
 
 - The app will display error messages in a dialog box.
 - Read the message carefully for information about what went wrong.
 - Click "OK" to dismiss the error dialog.
 
 Remember, your chats and personal information are kept secure. Always log out when using a shared device, and never share your password with others.
-
-Enjoy using the Chat App to stay connected with your friends and colleagues!
