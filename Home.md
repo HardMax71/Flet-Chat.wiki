@@ -32,7 +32,6 @@ Detailed information about the Flet-Chat API.
 
 - [API Overview](API-Overview)
 - [Authentication](Authentication)
-- [Endpoints](Endpoints)
 
 ## Architecture
 
