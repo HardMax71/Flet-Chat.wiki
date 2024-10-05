@@ -37,7 +37,7 @@ Detailed information about the Flet-Chat API.
 
 Understand the high-level design and architecture of Flet-Chat.
 
-- [System Architecture](System-Architecture)
+- [System Design](System-Design)
 - [Database Schema](Database-Schema)
 - [Real-time Communication Flow](Real-time-Communication-Flow)
 
